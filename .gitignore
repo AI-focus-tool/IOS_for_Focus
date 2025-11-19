@@ -1,0 +1,43 @@
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+build/
+DerivedData/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# IDE
+.vscode/
+.idea/
+*.swiftpm
+
+# OS
+.DS_Store
+*.plist~
+
+# Build artifacts
+*.ipa
+*.app
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Test Coverage
+*.profraw
+*.profdata
+
+# Environment
+.env
+.env.local
+
+# Node modules (if using package.json)
+node_modules/
+npm-debug.log
